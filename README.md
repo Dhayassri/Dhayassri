@@ -37,6 +37,9 @@ A smart monitoring dashboard that tracks real-time electrical parameters and det
 
 Developed a secure digital locker system using Arduino Uno and embedded systems concepts. The project features 4-bit binary password authentication, servo-based locking, LED and buzzer feedback, and an EEPROM-based lockout mechanism that prevents unauthorized access even after power resets.
 
+### ISTE Hackathon Portal
+A Firebase-powered hackathon management platform with role-based dashboards, secure authentication, team management, problem statement allocation, and project evaluation workflows.
+
 
 ## Currently Learning
 - Advanced Data Structures and Algorithms
