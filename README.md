@@ -11,7 +11,7 @@
 - Data Structures and Algorithms (DSA)
 - C 
 - Embedded C
-- PCB desing and verification
+- PCB design and verification
 
 ### Embedded Systems & IoT
 - ESP32
